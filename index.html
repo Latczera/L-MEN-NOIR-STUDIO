@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LÚMEN NOIR STUDIO | Fotografia de Casamento</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="main-header">
+        <nav class="nav-container">
+            <div class="logo">LÚMEN NOIR</div>
+            <ul class="nav-links">
+                <li><a href="#" data-tab="apresentacao" data-i18n="nav_intro" class="active">Apresentação</a></li>
+                <li><a href="#" data-tab="portfolio" data-i18n="nav_portfolio">Portfólio</a></li>
+                <li><a href="#" data-tab="planos" data-i18n="nav_plans">Planos & Valores</a></li>
+                <li><a href="#" data-tab="contrato" data-i18n="nav_contract">Contrato</a></li>
+                <li><a href="#" data-tab="agenda" data-i18n="nav_agenda">Agenda</a></li>
+                <li><a href="#" data-tab="contato" data-i18n="nav_contact">Contato</a></li>
+            </ul>
+            <div class="header-actions">
+                <div class="lang-switch">
+                    <button id="lang-btn" aria-label="Trocar idioma / Change language">PT | EN</button>
+                </div>
+                <button class="mobile-menu-btn" aria-label="Abrir menu">☰</button>
+            </div>
+        </nav>
+        <div class="mobile-overlay">
+            <button class="close-menu-btn" aria-label="Fechar menu">&times;</button>
+            <ul class="mobile-nav-links">
+                <li><a href="#" data-tab="apresentacao" data-i18n="nav_intro">Apresentação</a></li>
+                <li><a href="#" data-tab="portfolio" data-i18n="nav_portfolio">Portfólio</a></li>
+                <li><a href="#" data-tab="planos" data-i18n="nav_plans">Planos & Valores</a></li>
+                <li><a href="#" data-tab="contrato" data-i18n="nav_contract">Contrato</a></li>
+                <li><a href="#" data-tab="agenda" data-i18n="nav_agenda">Agenda</a></li>
+                <li><a href="#" data-tab="contato" data-i18n="nav_contact">Contato</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main id="content-wrapper">
+        <!-- APRESENTAÇÃO -->
+        <section id="apresentacao" class="tab-content active">
+            <div class="hero">
+                <div class="hero-overlay"></div>
+                <div class="hero-content">
+                    <h2 data-i18n="hero_sub">LÚMEN NOIR STUDIO</h2>
+                    <h1 data-i18n="hero_title">Fotografia e filmes de casamento</h1>
+                    <p data-i18n="hero_desc">Histórias reais contadas com emoção, estética e propósito</p>
+                    <button class="btn-primary" onclick="switchTab('portfolio')" data-i18n="hero_btn">Conhecer o portfólio</button>
+                </div>
+            </div>
+            <div class="intro-text-block">
+                <p data-i18n="intro_paragraph">
+                    Acreditamos que grandes histórias não precisam ser encenadas. 
+                    Nosso trabalho é observar, sentir e transformar momentos reais em memórias visuais que atravessam o tempo.
+                </p>
+            </div>
+        </section>
+
+        <!-- PORTFÓLIO -->
+        <section id="portfolio" class="tab-content">
+            <div class="container">
+                <div class="section-header">
+                    <h1 data-i18n="port_title">Portfólio</h1>
+                    <p data-i18n="port_sub">Seleção de histórias reais</p>
+                </div>
+                <div class="portfolio-grid">
+                    <div class="portfolio-item" data-category="campo" onclick="openModal('portfolio-campo.png')">
+                        <img src="portfolio-campo.png" alt="Casamento no campo">
+                        <div class="portfolio-overlay"><span data-i18n="cat_campo">Casamentos no campo</span></div>
+                    </div>
+                    <div class="portfolio-item" data-category="classico" onclick="openModal('portfolio-classico.png')">
+                        <img src="portfolio-classico.png" alt="Casamento clássico">
+                        <div class="portfolio-overlay"><span data-i18n="cat_classico">Casamentos clássicos</span></div>
+                    </div>
+                    <div class="portfolio-item" data-category="elopement" onclick="openModal('portfolio-elopement.png')">
+                        <img src="portfolio-elopement.png" alt="Elopement">
+                        <div class="portfolio-overlay"><span data-i18n="cat_elopement">Elopements</span></div>
+                    </div>
+                    <div class="portfolio-item" data-category="espontaneo" onclick="openModal('portfolio-espontaneo.png')">
+                        <img src="portfolio-espontaneo.png" alt="Momentos espontâneos">
+                        <div class="portfolio-overlay"><span data-i18n="cat_espontaneo">Momentos espontâneos</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PLANOS & VALORES -->
+        <section id="planos" class="tab-content">
+            <div class="container">
+                <div class="section-header">
+                    <p class="italic-intro" data-i18n="plans_intro">“Você não contrata apenas um serviço. Você investe em memória.”</p>
+                </div>
+                <div class="pricing-grid">
+                    <div class="plan-card">
+                        <h3 data-i18n="plan1_title">PLANO ESSENCIAL</h3>
+                        <div class="price">R$ 4.800</div>
+                        <ul>
+                            <li data-i18n="plan1_item1">Cobertura fotográfica</li>
+                            <li data-i18n="plan1_item2">Direção artística</li>
+                            <li data-i18n="plan1_item3">Edição profissional</li>
+                            <li data-i18n="plan1_item4">Galeria digital privada</li>
+                        </ul>
+                        <button class="btn-outline" data-i18n="plan1_btn">Selecionar plano</button>
+                    </div>
+                    <div class="plan-card highlighted">
+                        <h3 data-i18n="plan2_title">PLANO SIGNATURE</h3>
+                        <div class="price">R$ 7.900</div>
+                        <ul>
+                            <li data-i18n="plan2_item1">Fotografia completa</li>
+                            <li data-i18n="plan2_item2">Filme cinematográfico</li>
+                            <li data-i18n="plan2_item3">Storytelling narrativo</li>
+                            <li data-i18n="plan2_item4">Entrega premium</li>
+                        </ul>
+                        <button class="btn-primary" data-i18n="plan2_btn">Escolher este plano</button>
+                    </div>
+                    <div class="plan-card">
+                        <h3 data-i18n="plan3_title">PLANO NOIR EXPERIENCE</h3>
+                        <div class="price">R$ 12.500</div>
+                        <ul>
+                            <li data-i18n="plan3_item1">Fotografia + filme completo</li>
+                            <li data-i18n="plan3_item2">Teaser cinematográfico</li>
+                            <li data-i18n="plan3_item3">Direção total do dia</li>
+                            <li data-i18n="plan3_item4">Atendimento exclusivo</li>
+                        </ul>
+                        <button class="btn-outline" data-i18n="plan3_btn">Solicitar proposta</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTRATO -->
+        <section id="contrato" class="tab-content">
+            <div class="container small-container">
+                <div class="section-header">
+                    <h1 data-i18n="contract_title">Contrato e Transparência</h1>
+                </div>
+                <div class="contract-blocks">
+                    <div class="info-block">
+                        <h4 data-i18n="contract_h1">Como funciona o processo</h4>
+                        <p data-i18n="contract_p1">Desde a primeira reunião até a entrega final, mantemos uma comunicação clara e um cronograma definido para sua tranquilidade.</p>
+                    </div>
+                    <div class="info-block">
+                        <h4 data-i18n="contract_h2">Direitos de uso de imagem</h4>
+                        <p data-i18n="contract_p2">Garantimos sua privacidade e definimos como as imagens podem ser utilizadas em nosso portfólio, sempre com sua autorização.</p>
+                    </div>
+                    <div class="info-block">
+                        <h4 data-i18n="contract_h3">Prazos de entrega</h4>
+                        <p data-i18n="contract_p3">Nossas edições são artesanais. Entregamos uma prévia em 48h e o material completo em até 60 dias úteis.</p>
+                    </div>
+                    <div class="info-block">
+                        <h4 data-i18n="contract_h4">Formas de pagamento</h4>
+                        <p data-i18n="contract_p4">Aceitamos parcelamento via transferência bancária ou cartão de crédito, com quitação até 15 dias antes do evento.</p>
+                    </div>
+                    <div class="info-block">
+                        <h4 data-i18n="contract_h5">Política de cancelamento</h4>
+                        <p data-i18n="contract_p5">Regras claras sobre remarcações e cancelamentos, protegendo ambas as partes em situações imprevistas.</p>
+                    </div>
+                </div>
+                <div class="btn-group">
+                    <button class="btn-outline" data-i18n="contract_btn1">Baixar contrato em PDF</button>
+                    <button class="btn-primary" data-i18n="contract_btn2">Solicitar contrato personalizado</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- AGENDA -->
+        <section id="agenda" class="tab-content">
+            <div class="container small-container">
+                <div class="section-header">
+                    <h1 data-i18n="agenda_title">Disponibilidade</h1>
+                    <p data-i18n="agenda_intro">“Atendemos um número limitado de casamentos por ano para garantir qualidade máxima em cada história.”</p>
+                </div>
+                <div class="agenda-list">
+                    <div class="agenda-item">
+                        <span class="month" data-i18n="month_1">Janeiro 2024</span>
+                        <span class="status available" data-i18n="status_avail">Disponível</span>
+                    </div>
+                    <div class="agenda-item">
+                        <span class="month" data-i18n="month_2">Fevereiro 2024</span>
+                        <span class="status limited" data-i18n="status_lim">Poucas vagas</span>
+                    </div>
+                    <div class="agenda-item">
+                        <span class="month" data-i18n="month_3">Março 2024</span>
+                        <span class="status closed" data-i18n="status_closed">Agenda fechada</span>
+                    </div>
+                    <div class="agenda-item">
+                        <span class="month" data-i18n="month_4">Abril 2024</span>
+                        <span class="status available" data-i18n="status_avail">Disponível</span>
+                    </div>
+                </div>
+                <div class="center-btn">
+                    <button class="btn-primary" data-i18n="agenda_btn">Consultar disponibilidade</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTATO -->
+        <section id="contato" class="tab-content">
+            <div class="container">
+                <div class="contact-wrapper">
+                    <div class="contact-info">
+                        <h1 data-i18n="contact_title_page">Vamos conversar?</h1>
+                        <div class="contact-details">
+                            <p><strong>WhatsApp:</strong> <a href="tel:+13059174826">+1 (305) 917-4826</a></p>
+                            <p><strong>E-mail:</strong> <a href="mailto:lumennoirstudio@gmail.com">lumennoirstudio@gmail.com</a></p>
+                        </div>
+                    </div>
+                    <form class="contact-form" onsubmit="event.preventDefault(); alert('Mensagem enviada!');">
+                        <div class="form-group">
+                            <label for="name" data-i18n="form_name">Nome</label>
+                            <input type="text" id="name" required placeholder="...">
+                        </div>
+                        <div class="form-group">
+                            <label for="email" data-i18n="form_email">E-mail</label>
+                            <input type="email" id="email" required placeholder="...">
+                        </div>
+                        <div class="form-group">
+                            <label for="message" data-i18n="form_msg">Mensagem</label>
+                            <textarea id="message" rows="5" required placeholder="..."></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary" data-i18n="form_btn">Enviar mensagem</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- MODAL -->
+    <div id="image-modal" class="modal">
+        <span class="modal-close">&times;</span>
+        <img class="modal-content" id="modal-img">
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
